@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Simple Shop — Online Store</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#">SimpleShop</a>
+        <form class="search" role="search">
+          <input type="search" placeholder="Search products, e.g. headphones" />
+        </form>
+        <nav class="header-nav">
+          <a href="#">Login</a>
+          <button id="cart-button" class="cart-toggle" aria-label="Open cart">Cart (<span id="cart-count">0</span>)</button>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container">
+          <h1>Find your next favorite product</h1>
+          <p>Curated selection of electronics, accessories, and gifts — fast shipping.</p>
+        </div>
+      </section>
+
+      <section class="catalog container">
+        <aside class="filters">
+          <h2>Filters</h2>
+          <label>Category
+            <select>
+              <option>All</option>
+              <option>Electronics</option>
+              <option>Accessories</option>
+              <option>Home</option>
+            </select>
+          </label>
+          <label>Price
+            <select>
+              <option>All</option>
+              <option>Under $25</option>
+              <option>$25–$100</option>
+              <option>$100+</option>
+            </select>
+          </label>
+          <button class="btn-secondary">Apply</button>
+        </aside>
+
+        <section class="products">
+          <div class="products-grid">
+            <!-- Product cards -->
+            <article class="product-card" data-id="p1" data-name="Wireless Headphones" data-price="79.00">
+              <img src="https://m.media-amazon.com/images/I/61RahTQtAqL._AC_UF1000,1000_QL80_.jpg" alt="Headphones" />
+              <h3>Wireless Headphones</h3>
+              <p class="price">$79.00</p>
+              <button class="btn-primary">Add to Cart</button>
+            </article>
+
+            <article class="product-card" data-id="p2" data-name="Bluetooth Speaker" data-price="49.00">
+              <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='260'><rect fill='lightgray' width='100%' height='100%'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='gray' font-size='24'>Speaker</text></svg>" alt="Bluetooth Speaker" />
+              <h3>Bluetooth Speaker</h3>
+              <p class="price">$49.00</p>
+              <button class="btn-primary">Add to Cart</button>
+            </article>
+
+            <article class="product-card" data-id="p3" data-name="Smart Watch" data-price="129.00">
+              <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='260'><rect fill='lightgray' width='100%' height='100%'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='gray' font-size='24'>Watch</text></svg>" alt="Smart Watch" />
+              <h3>Smart Watch</h3>
+              <p class="price">$129.00</p>
+              <button class="btn-primary">Add to Cart</button>
+            </article>
+
+            <article class="product-card" data-id="p4" data-name="Travel Backpack" data-price="59.00">
+              <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='260'><rect fill='lightgray' width='100%' height='100%'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='gray' font-size='24'>Backpack</text></svg>" alt="Travel Backpack" />
+              <h3>Travel Backpack</h3>
+              <p class="price">$59.00</p>
+              <button class="btn-primary">Add to Cart</button>
+            </article>
+
+            <article class="product-card" data-id="p5" data-name="Compact Camera" data-price="299.00">
+              <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='260'><rect fill='lightgray' width='100%' height='100%'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='gray' font-size='24'>Camera</text></svg>" alt="Compact Camera" />
+              <h3>Compact Camera</h3>
+              <p class="price">$299.00</p>
+              <button class="btn-primary">Add to Cart</button>
+            </article>
+
+            <article class="product-card" data-id="p6" data-name="LED Desk Lamp" data-price="29.00">
+              <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='260'><rect fill='lightgray' width='100%' height='100%'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='gray' font-size='24'>Lamp</text></svg>" alt="Desk Lamp" />
+              <h3>LED Desk Lamp</h3>
+              <p class="price">$29.00</p>
+              <button class="btn-primary">Add to Cart</button>
+            </article>
+
+            <article class="product-card" data-id="p7" data-name="Running Sneakers" data-price="89.00">
+              <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='260'><rect fill='lightgray' width='100%' height='100%'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='gray' font-size='24'>Shoes</text></svg>" alt="Sneakers" />
+              <h3>Running Sneakers</h3>
+              <p class="price">$89.00</p>
+              <button class="btn-primary">Add to Cart</button>
+            </article>
+
+            <article class="product-card" data-id="p8" data-name="Ceramic Mug" data-price="14.00">
+              <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='260'><rect fill='lightgray' width='100%' height='100%'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='gray' font-size='24'>Mug</text></svg>" alt="Coffee Mug" />
+              <h3>Ceramic Mug</h3>
+              <p class="price">$14.00</p>
+              <button class="btn-primary">Add to Cart</button>
+            </article>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <!-- Cart drawer -->
+    <div class="cart-drawer" id="cart-drawer" aria-hidden="true">
+      <div class="cart-header">
+        <h3>Your Cart</h3>
+        <button id="cart-close" aria-label="Close cart">×</button>
+      </div>
+      <div class="cart-items" id="cart-items">
+        <!-- Items injected by app.js -->
+      </div>
+      <div class="cart-footer">
+        <div class="cart-total">Total: <span id="cart-total">$0.00</span></div>
+        <button id="checkout-button" class="btn-primary">Checkout</button>
+      </div>
+    </div>
+    <div class="cart-backdrop" id="cart-backdrop"></div>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© <span id="year">2026</span> SimpleShop — Built with HTML & CSS</p>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
